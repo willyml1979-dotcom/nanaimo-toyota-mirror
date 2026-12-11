@@ -1,24 +1,16 @@
 {
   "dealership": "Nanaimo Toyota",
-  "generated_at": "2026-11-18T21:34:26",
-  "vehicle_count": 240,
+  "generated_at": "2026-12-10T18:32:55",
+  "vehicle_count": 237,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "Toyota Tundra 2012 for salein Nanaimo",
-      "vin": "5TFUY5F14CX258186",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/f036a6071a30.html",
+      "name": "Toyota Prius C 2014 for salein Nanaimo",
+      "vin": "JTDKDTB31E1558298",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/edc245257193.html",
       "condition": "used",
-      "price": 22995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota RAV4 2016 for salein Nanaimo",
-      "vin": "2T3BFREV6GW489414",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/1f4cb9fca5ea.html",
-      "condition": "used",
-      "price": 23995.0,
+      "price": 13995.0,
       "price_currency": "CAD"
     },
     {
@@ -30,14 +22,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota Corolla IM 2018 for salein Nanaimo",
-      "vin": "JTNKARJE7JJ563784",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/68b2d480c4b6.html",
-      "condition": "used",
-      "price": 20995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Toyota Camry 2019 for salein Nanaimo",
       "vin": "4T1B21HK8KU511011",
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/17de456ce073.html",
@@ -46,43 +30,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota RAV4 2019 for salein Nanaimo",
-      "vin": "2T3B1RFV6KW008678",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/461ae3448173.html",
+      "name": "Toyota Prius Prime 2020 for salein Nanaimo",
+      "vin": "JTDKARFP4L3128159",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/dfc97b53c98e.html",
       "condition": "used",
-      "price": 25995.0,
+      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen Golf 2019 for salein Nanaimo",
-      "vin": "3VWG57AU8KM013196",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/9792aa0399c2.html",
+      "name": "Toyota Highlander 2021 for salein Nanaimo",
+      "vin": "5TDGZRBH3MS120406",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/aa3f7f6949fa.html",
       "condition": "used",
-      "price": 12995.0,
+      "price": 41995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Santa Fe 2020 for salein Nanaimo",
-      "vin": "5NMS5CAA2LH145452",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/8074572e9692.html",
+      "name": "Ford Bronco Sport 2022 for salein Nanaimo",
+      "vin": "3FMCR9D95NRE05824",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/1c03f9edaa3a.html",
       "condition": "used",
-      "price": 19995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota RAV4 2020 for salein Nanaimo",
-      "vin": "2T3R1RFV0LC077240",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/b2c96c0c3a02.html",
-      "condition": "used",
-      "price": 34995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota C-HR 2021 for salein Nanaimo",
-      "vin": "JTNKHMBX0M1122159",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/7a3e22e5f287.html",
-      "condition": "used",
-      "price": 25995.0,
+      "price": 32995.0,
       "price_currency": "CAD"
     },
     {
@@ -91,6 +59,14 @@
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/4b959fadde9e.html",
       "condition": "used",
       "price": 38995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Kicks 2022 for salein Nanaimo",
+      "vin": "3N1CP5DV2NL516854",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/768c1d35ccef.html",
+      "condition": "used",
+      "price": 20995.0,
       "price_currency": "CAD"
     },
     {
@@ -110,17 +86,17 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota Prius Prime 2022 for salein Nanaimo",
-      "vin": "JTDKAMFP6N3217141",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/cdf18c82009b.html",
-      "condition": "used",
-      "price": 29995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Toyota RAV4 Hybrid 2022 for salein Nanaimo",
       "vin": "2T35WRFV1NW131999",
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/09b46a48d16f.html",
+      "condition": "used",
+      "price": 45995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Sienna 2022 for salein Nanaimo",
+      "vin": "5TDGRKEC7NS104461",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/6541d0bc0542.html",
       "condition": "used",
       "price": 45995.0,
       "price_currency": "CAD"
@@ -142,19 +118,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota BZ4X 2023 for salein Nanaimo",
-      "vin": "JTMABACA9PA009924",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/95c596cf87be.html",
+      "name": "Toyota Camry 2023 for salein Nanaimo",
+      "vin": "4T1KZ1AK8PU076777",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/cbbacd61c90e.html",
       "condition": "used",
-      "price": 30995.0,
+      "price": 34995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota Corolla Hybrid 2023 for salein Nanaimo",
-      "vin": "JTDBDMHE2P3005276",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/f13ebf3919e0.html",
+      "name": "Toyota Highlander 2023 for salein Nanaimo",
+      "vin": "5TDKDRBH6PS031989",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/4d7a327a12e2.html",
       "condition": "used",
-      "price": 30995.0,
+      "price": 44995.0,
       "price_currency": "CAD"
     },
     {
@@ -163,6 +139,14 @@
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/9ee37315ca6b.html",
       "condition": "used",
       "price": 54995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Tacoma 2023 for salein Nanaimo",
+      "vin": "3TYCZ5AN5PT178637",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/a76b1253c376.html",
+      "condition": "used",
+      "price": 47995.0,
       "price_currency": "CAD"
     },
     {
@@ -198,22 +182,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Tesla Model 3 2024 for salein Nanaimo",
-      "vin": "LRW3E7FA2RC057980",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/05c483e63bfc.html",
-      "condition": "used",
-      "price": 38995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota BZ4X 2024 for salein Nanaimo",
-      "vin": "JTMABACA1RA048140",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/d0e7c7ab44c9.html",
-      "condition": "used",
-      "price": 38995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Toyota Highlander 2024 for salein Nanaimo",
       "vin": "5TDKDRBH9RS556807",
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/69b32c110bf5.html",
@@ -238,27 +206,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Toyota 4Runner 2025 for salein Nanaimo",
+      "vin": "JTEVB5BR0S5007539",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/59d5c50316d7.html",
+      "condition": "used",
+      "price": 67995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Toyota Camry 2025 for salein Nanaimo",
       "vin": "4T1DAACK6SU606332",
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/e681c899161a.html",
       "condition": "used",
       "price": 35995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota Corolla 2025 for salein Nanaimo",
-      "vin": "5YFB4MDE1SP326179",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/70418038d743.html",
-      "condition": "used",
-      "price": 25995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota Corolla Hybrid 2025 for salein Nanaimo",
-      "vin": "JTDBCMFE6S3104424",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/5ec575ee5b55.html",
-      "condition": "used",
-      "price": 29995.0,
       "price_currency": "CAD"
     },
     {
@@ -270,11 +230,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Toyota RAV4 Plug-In Hybrid 2025 for salein Nanaimo",
+      "vin": "JTMGB3FV3SD277668",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/6e71204ac677.html",
+      "condition": "used",
+      "price": 52995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Sequoia 2025 for salein Nanaimo",
+      "vin": "7SVAAABA2SX056020",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/f92a2615fa62.html",
+      "condition": "used",
+      "price": 98995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Toyota Sienna 2025 for salein Nanaimo",
-      "vin": "5TDGRKEC6SS274077",
+      "vin": "5TDGRKEC1SS281079",
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/a4dddc9a0972.html",
       "condition": "used",
-      "price": 49995.0,
+      "price": 50995.0,
       "price_currency": "CAD"
     },
     {
@@ -282,15 +258,15 @@
       "vin": "3TYLB5JN4ST087355",
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/93ebe362a836.html",
       "condition": "used",
-      "price": 50995.0,
+      "price": 48995.0,
       "price_currency": "CAD"
     },
     {
       "name": "Toyota Corolla 2026 for salein Nanaimo",
-      "vin": "5YFB4MDE7TP386727",
+      "vin": "5YFB4MDE8TP387501",
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/7fa007cb9f86.html",
       "condition": "used",
-      "price": 27995.0,
+      "price": 28995.0,
       "price_currency": "CAD"
     },
     {
@@ -318,25 +294,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2012 Toyota Tundra 4WD Double Cab Standard Bed 5.7L SR5in Nanaimo",
-      "vin": "5TFUY5F14CX258186",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/916ca26e4707.html",
-      "year": 2012,
+      "name": "2014 Toyota Prius C 5dr HB Technologyin Nanaimo",
+      "vin": "JTDKDTB31E1558298",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/43c0da6c33c6.html",
+      "year": 2014,
       "make": "Toyota",
-      "model": "Tundra",
+      "model": "Prius",
       "condition": "used",
-      "price": 22995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Toyota RAV4 AWD 4dr LEin Nanaimo",
-      "vin": "2T3BFREV6GW489414",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/1fe6e880a350.html",
-      "year": 2016,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 23995.0,
+      "price": 13995.0,
       "price_currency": "CAD"
     },
     {
@@ -384,17 +349,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Mercedes-Benz SLC 300 Roadsterin Nanaimo",
-      "vin": "WDDPK3JA5JF154399",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/59409c3ffe66.html",
-      "year": 2018,
-      "make": "Mercedes-Benz",
-      "model": "SLC 300 Roadsterin Nanaimo",
-      "condition": "used",
-      "price": 34995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Porsche Macan GTS AWDin Nanaimo",
       "vin": "WP1AG2A52JLB61048",
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/245c0b142a4c.html",
@@ -414,17 +368,6 @@
       "model": "1500",
       "condition": "new",
       "price": 30995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Toyota Corolla iM CVTin Nanaimo",
-      "vin": "JTNKARJE7JJ563784",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/2e72a084006b.html",
-      "year": 2018,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "used",
-      "price": 20995.0,
       "price_currency": "CAD"
     },
     {
@@ -450,17 +393,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Toyota RAV4 AWD LEin Nanaimo",
-      "vin": "2T3B1RFV6KW008678",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/e1d044b80597.html",
-      "year": 2019,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 25995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Toyota 4Runner ",
       "vin": "JTEBU5JR6K5641548",
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/new/4756fef49bac.html",
@@ -483,25 +415,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Volkswagen Golf Highline 5-door Autoin Nanaimo",
-      "vin": "3VWG57AU8KM013196",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/b3de95c4f876.html",
-      "year": 2019,
-      "make": "Volkswagen",
-      "model": "Golf",
-      "condition": "used",
-      "price": 12995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Hyundai Santa Fe 2.0T Ultimate AWDin Nanaimo",
-      "vin": "5NMS5CAA2LH145452",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/4a0919898646.html",
+      "name": "2020 Land Rover Range Rover P525 5.0L V8 Supercharged HSE SWBin Nanaimo",
+      "vin": "SALGS2SE0LA577356",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/55fa826014b2.html",
       "year": 2020,
-      "make": "Hyundai",
-      "model": "Santa Fe",
+      "make": "Land",
+      "model": "Rover Range Rover P525 5.0L V8 Supercharged HSE SWBin Nanaimo",
       "condition": "used",
-      "price": 19995.0,
+      "price": 43995.0,
       "price_currency": "CAD"
     },
     {
@@ -516,14 +437,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Toyota RAV4 XLE AWDin Nanaimo",
-      "vin": "2T3R1RFV0LC077240",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/b613977c3079.html",
+      "name": "2020 Toyota Prius Prime Upgrade Autoin Nanaimo",
+      "vin": "JTDKARFP4L3128159",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/61640f28a1c1.html",
       "year": 2020,
       "make": "Toyota",
-      "model": "RAV4",
+      "model": "Prius Prime",
       "condition": "used",
-      "price": 34995.0,
+      "price": 24995.0,
       "price_currency": "CAD"
     },
     {
@@ -549,14 +470,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Toyota C-HR Limited FWDin Nanaimo",
-      "vin": "JTNKHMBX0M1122159",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/99939d907e3b.html",
+      "name": "2021 Toyota Highlander XLE AWDin Nanaimo",
+      "vin": "5TDGZRBH3MS120406",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/bf26b7874dec.html",
       "year": 2021,
       "make": "Toyota",
-      "model": "C-HR",
+      "model": "Highlander",
       "condition": "used",
-      "price": 25995.0,
+      "price": 41995.0,
       "price_currency": "CAD"
     },
     {
@@ -571,6 +492,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Ford Bronco Sport Badlands 4x4in Nanaimo",
+      "vin": "3FMCR9D95NRE05824",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/d28da3d55a72.html",
+      "year": 2022,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "used",
+      "price": 32995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 GMC Canyon Crew Cab Long Box 4-Wheel Drive Denaliin Nanaimo",
       "vin": "1GTG6EEN0N1119070",
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/cacc06874d85.html",
@@ -579,6 +511,17 @@
       "model": "Canyon",
       "condition": "used",
       "price": 38995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Nissan Kicks SR FWDin Nanaimo",
+      "vin": "3N1CP5DV2NL516854",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/f6716dea2e47.html",
+      "year": 2022,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used",
+      "price": 20995.0,
       "price_currency": "CAD"
     },
     {
@@ -593,14 +536,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Toyota Prius Prime Upgrade Autoin Nanaimo",
-      "vin": "JTDKAMFP6N3217141",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/a17483bd7821.html",
+      "name": "2022 Toyota Highlander Limited AWDin Nanaimo",
+      "vin": "5TDFZRBH4NS203288",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/d5929b6f7bf9.html",
       "year": 2022,
       "make": "Toyota",
-      "model": "Prius Prime",
+      "model": "Highlander",
       "condition": "used",
-      "price": 29995.0,
+      "price": 43995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Toyota RAV4 Hybrid XSE AWDin Nanaimo",
+      "vin": "2T35WRFV1NW131999",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/900f67ea135b.html",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "RAV4 Hybrid",
+      "condition": "used",
+      "price": 45995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Toyota Sienna XLE 8-Passenger FWDin Nanaimo",
+      "vin": "5TDGRKEC7NS104461",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/af94e2f7350f.html",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "used",
+      "price": 45995.0,
       "price_currency": "CAD"
     },
     {
@@ -648,25 +613,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Toyota Corolla Hybrid SE CVT AWDin Nanaimo",
-      "vin": "JTDBDMHE2P3005276",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/69bdaf67682f.html",
+      "name": "2023 Toyota Camry TRD Autoin Nanaimo",
+      "vin": "4T1KZ1AK8PU076777",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/0f2e05cfde52.html",
       "year": 2023,
       "make": "Toyota",
-      "model": "Corolla Hybrid",
+      "model": "Camry",
       "condition": "used",
-      "price": 30995.0,
+      "price": 34995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Toyota bZ4X XLE AWDin Nanaimo",
-      "vin": "JTMABACA9PA009924",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/0701b366933b.html",
+      "name": "2023 Toyota Highlander XLE AWDin Nanaimo",
+      "vin": "5TDKDRBH6PS031989",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/3fa1da87ce9b.html",
       "year": 2023,
       "make": "Toyota",
-      "model": "bZ4X",
+      "model": "Highlander",
       "condition": "used",
-      "price": 30995.0,
+      "price": 44995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota Tacoma 4x4 Double Cab Auto SBin Nanaimo",
+      "vin": "3TYCZ5AN5PT178637",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/9646fad4dba4.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 47995.0,
       "price_currency": "CAD"
     },
     {
@@ -736,36 +712,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Tesla Model 3 RWD *Ltd Avail*in Nanaimo",
-      "vin": "LRW3E7FA2RC057980",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/9b5d5334fb3f.html",
+      "name": "2024 Toyota Tacoma 4x4 Double Cab Autoin Nanaimo",
+      "vin": "3TYLB5JN4RT037775",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/da9a6d58d539.html",
       "year": 2024,
-      "make": "Tesla",
-      "model": "Model 3",
+      "make": "Toyota",
+      "model": "Tacoma",
       "condition": "used",
-      "price": 38995.0,
+      "price": 49995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota Tundra 4x4 Crewmax Platinumin Nanaimo",
-      "vin": "5TFNA5DB0RX145927",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/86fe0e6e6afe.html",
+      "name": "2024 Toyota Tacoma 4x4 Double Cab Autoin Nanaimo",
+      "vin": "3TYLB5JN1RT048197",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/8e342bbdc8d5.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 49995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota Tundra 4x4 Crewmax SRin Nanaimo",
+      "vin": "5TFKB5DB1RX238410",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/9b1c0d5bd125.html",
       "year": 2024,
       "make": "Toyota",
       "model": "Tundra",
       "condition": "used",
-      "price": 63995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota bZ4X XLE AWDin Nanaimo",
-      "vin": "JTMABACA1RA048140",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/47dd9c673d50.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "bZ4X",
-      "condition": "used",
-      "price": 38995.0,
+      "price": 50995.0,
       "price_currency": "CAD"
     },
     {
@@ -857,25 +833,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota Corolla L CVTin Nanaimo",
-      "vin": "5YFB4MDE1SP326179",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/88228d090018.html",
+      "name": "2025 Toyota Sienna LE 8-Passenger FWDin Nanaimo",
+      "vin": "5TDGRKEC1SS281079",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/7a13df4d7967.html",
       "year": 2025,
       "make": "Toyota",
-      "model": "Corolla",
+      "model": "Sienna",
       "condition": "used",
-      "price": 25995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Toyota Corolla Hybrid LE CVTin Nanaimo",
-      "vin": "JTDBCMFE6S3104424",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/8fa8af846ee4.html",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "Corolla Hybrid",
-      "condition": "used",
-      "price": 29995.0,
+      "price": 50995.0,
       "price_currency": "CAD"
     },
     {
@@ -886,7 +851,29 @@
       "make": "Toyota",
       "model": "Tacoma",
       "condition": "used",
-      "price": 50995.0,
+      "price": 48995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota Tacoma 4x4 Double Cab Manual SBin Nanaimo",
+      "vin": "3TYLE5JN4ST064956",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/c4458d4221cf.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 51995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Toyota Tacoma 4x4 Double Cab Autoin Nanaimo",
+      "vin": "3TYLB5JN5ST087543",
+      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/752514131555.html",
+      "year": 2025,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 48995.0,
       "price_currency": "CAD"
     },
     {
@@ -968,17 +955,6 @@
     },
     {
       "name": "2026 Toyota Corolla L CVTin Nanaimo",
-      "vin": "5YFB4MDE7TP386727",
-      "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/32b84640406a.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "used",
-      "price": 27995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla L CVTin Nanaimo",
       "vin": "5YFB4MDE8TP387501",
       "url": "https://willyml1979-dotcom.github.io/nanaimo-toyota-mirror/used/199f595cd819.html",
       "year": 2026,
@@ -1007,7 +983,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "used",
-      "price": 37995.0,
+      "price": 35995.0,
       "price_currency": "CAD"
     },
     {
@@ -1018,7 +994,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "used",
-      "price": 38995.0,
+      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
@@ -1029,7 +1005,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "used",
-      "price": 38995.0,
+      "price": 36995.0,
       "price_currency": "CAD"
     },
     {
